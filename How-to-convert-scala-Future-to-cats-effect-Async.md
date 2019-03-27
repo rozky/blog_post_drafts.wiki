@@ -1,4 +1,4 @@
-`IO.fromFuture` has already solved this problem so here is a copy of the method but modified to use `Async[F]`. 
+`cats.effect.IO.fromFuture` ([source](https://github.com/typelevel/cats-effect/blob/master/core/shared/src/main/scala/cats/effect/IO.scala)) has already solved this problem so here is a copy of the method but modified to use `Async[F]`. 
 
 I recommend to checkout [the following answer](https://stackoverflow.com/a/53703515/398362) on Stackoverflow.
 
@@ -17,7 +17,7 @@ object AsyncSupport {
     ff.flatMap(f => fromFuture(f))
   }
 
-  def fromFuture[F[_], A](f: Future[A])(implicit F: Async[F]): F[A] = {
+  private def fromFuture[F[_], A](f: Future[A])(implicit F: Async[F]): F[A] = {
     f.value match {
       case Some(result) =>
         result match {
@@ -34,4 +34,9 @@ object AsyncSupport {
     }
   }
 }
+```
+
+Recommended usage (make sure to checkout doc of `cats.effect.IO.fromFuture` ([source](https://github.com/typelevel/cats-effect/blob/master/core/shared/src/main/scala/cats/effect/IO.scala)) for nice explanation.
+```scala
+AsyncSupport.fromFuture(F.catchNonFatal(httpClient.execute(request)))
 ```
