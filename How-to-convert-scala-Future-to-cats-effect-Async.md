@@ -1,4 +1,4 @@
-IO.fromFuture has already solved this problem so here is a copy of the method but modified to use Async[F].
+`IO.fromFuture` has already solved this problem so here is a copy of the method but modified to use `Async[F]`.
 
 ```scala
 import cats.implicits._
