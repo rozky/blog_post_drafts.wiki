@@ -38,5 +38,5 @@ object AsyncSupport {
 
 Recommended usage (make sure to checkout doc of `cats.effect.IO.fromFuture` ([source](https://github.com/typelevel/cats-effect/blob/master/core/shared/src/main/scala/cats/effect/IO.scala)) for nice explanation.
 ```scala
-AsyncSupport.fromFuture(F.catchNonFatal(httpClient.execute(request)))
+AsyncSupport.fromFuture(F.delay(httpClient.execute(request)))
 ```
