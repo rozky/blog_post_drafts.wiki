@@ -1,4 +1,4 @@
-# Kubernetes Aliases 
+# ~/.bash_profile
 
 
 ```bash
