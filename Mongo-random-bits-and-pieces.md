@@ -13,7 +13,15 @@ mongo "mongodb://localhost:27017/json-storage-db" \
     --authenticationDatabase "admin"
 ```
 
-## Execute command
+## Check database status
+
+```bash
+mongo -u 'root' -p 'example' \
+    --authenticationDatabase 'admin' \
+    --eval 'printjson(db.serverStatus())'
+```
+
+
 
 ## Get database names
 
