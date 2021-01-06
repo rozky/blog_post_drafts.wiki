@@ -6,9 +6,33 @@
 mongo --host localhost:27017 \
     -u "root" -p "example" \
     --authenticationDatabase "admin"
+
+# or connect to specific collection
+mongo "mongodb://localhost:27017/json-storage-db" \
+    -u "root" -p "example" \
+    --authenticationDatabase "admin"
 ```
 
 ## Execute command
+
+## Get database names
+
+```shell
+mongo --host localhost:27017 \
+    -u "root" -p "example" \
+    --authenticationDatabase "admin" \
+    --eval "printjson(db.getMongo().getDBNames())"
+```
+
+## Get collection names
+
+```shell
+mongo "mongodb://localhost:27017/json-storage-db" \
+    -u "root" -p "example" \
+    --authenticationDatabase "admin" \
+    --eval "printjson(db.getCollectionNames())"
+```
+
 
 ## Delete all documents from a collection
 
