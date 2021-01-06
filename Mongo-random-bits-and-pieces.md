@@ -13,6 +13,15 @@ mongo "mongodb://localhost:27017/json-storage-db" \
     --authenticationDatabase "admin"
 ```
 
+## Run a shell command using docker 
+
+Use a docker image to execute a mongo shell command against a mongo server running locally.
+
+```bash
+docker run -it --rm --net="host" mongo \
+    /bin/bash -c "mongo -u 'root' -p 'example' --authenticationDatabase 'admin' --eval 'printjson(db.serverStatus())'"
+```
+
 ## Check database status
 
 ```bash
@@ -20,8 +29,6 @@ mongo -u 'root' -p 'example' \
     --authenticationDatabase 'admin' \
     --eval 'printjson(db.serverStatus())'
 ```
-
-
 
 ## Get database names
 
