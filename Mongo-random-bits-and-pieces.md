@@ -1,5 +1,3 @@
-# Mongo
-
 "Anything" I had to faced when worked with Mongo.
 
 ## Connect
