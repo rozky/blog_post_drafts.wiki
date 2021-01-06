@@ -25,6 +25,9 @@ docker run -it --rm --net="host" mongo \
 ## Check database status
 
 ```bash
+db.serverStatus()
+
+# or using mongo shell
 mongo -u 'root' -p 'example' \
     --authenticationDatabase 'admin' \
     --eval 'printjson(db.serverStatus())'
@@ -33,6 +36,9 @@ mongo -u 'root' -p 'example' \
 ## Get database names
 
 ```shell
+db.getMongo().getDBNames()
+
+# or using mongo shell
 mongo --host localhost:27017 \
     -u "root" -p "example" \
     --authenticationDatabase "admin" \
