@@ -2,6 +2,17 @@
 Shared variables: 
 - `_db = FirebaseFirestore.instance`
 
+## Get document by id
+
+```dart
+Future<AvailabilityEntity> getAvailability(String id) async {
+    return _db
+        .collection(collection).doc(id)
+        .get()
+        .then((value) => AvailabilityEntity.fromMap(value.data()));
+  }
+```
+
 ## Filter documents by some field
 
 ```dart
