@@ -6,7 +6,9 @@
 
 ## JSON 
 
-```bash
+Note: Use `fromJson` and `toJson` otherwise nested classes may not work as expected. For nested classes you also need to set `explicitToJson: true`.
+
+```dart
 import 'package:json_annotation/json_annotation.dart';
 
 // this file get generated 
@@ -17,11 +19,6 @@ class TennisLeagueEntity {
   final String id;
   final String userId;
 
-  TennisLeagueEntity({
-    this.id,
-    this.userId,
-  });
-
   factory TennisLeagueEntity.fromJson(Map<String, dynamic> json) =>
       _$TennisLeagueEntityFromJson(json);
 
@@ -31,10 +28,6 @@ class TennisLeagueEntity {
 @JsonSerializable(includeIfNull: false)
 class TennisLeagueEntry {
   final String name;
-
-  TennisLeagueEntry({
-    this.name,
-  });
 
   factory TennisLeagueEntry.fromJson(Map<String, dynamic> json) =>
       _$TennisLeagueEntryFromJson(json);
