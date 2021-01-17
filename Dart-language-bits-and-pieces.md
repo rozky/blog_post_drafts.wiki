@@ -4,6 +4,20 @@
 [1,2,3].expand((e) => [e, e+1])
 ```
 
+## Method with generics
+
+```dart
+List<T> insertAllIf<T>(bool condition, List<T> elements) {
+  return condition ? elements : [];
+}
+```
+
+## Generate sequence of int
+
+```dart
+List<int> listOfInts(int count) => List<int>.generate(count, (i) => i);
+```
+
 ## JSON 
 
 Note: Use `fromJson` and `toJson` otherwise nested classes may not work as expected. For nested classes you also need to set `explicitToJson: true`.
