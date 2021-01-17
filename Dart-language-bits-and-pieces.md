@@ -17,6 +17,13 @@ List<T> insertAllIf<T>(bool condition, List<T> elements) {
 ```dart
 List<int> listOfInts(int count) => List<int>.generate(count, (i) => i);
 ```
+## Validate constructor argument
+
+```dart
+TennisLeagueForm({Key key, this.model})
+      : assert(model != null, "Model is required"),
+        super(key: key);
+```
 
 ## JSON 
 
