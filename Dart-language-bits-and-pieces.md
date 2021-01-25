@@ -4,6 +4,16 @@
 [1,2,3].expand((e) => [e, e+1])
 ```
 
+## Work with future
+
+```dart
+// map example
+myfuture.then((A result) => B);
+
+// flatMap example
+myfuture.then((A result) => Future<B>);
+```
+
 ## Method with generics
 
 ```dart
