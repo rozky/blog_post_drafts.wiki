@@ -26,3 +26,13 @@ Future<List<AvailabilityEntity>> getAvailability(String userId) async {
             .toList());
   }
 ```
+
+## Icon using Asset image
+
+```dart
+ImageIcon(
+    AssetImage("images/iconmonstr-tennis-1-32.png"),
+    color: Color(0xFF3A5A98),
+    size: _iconSize,
+)
+```
