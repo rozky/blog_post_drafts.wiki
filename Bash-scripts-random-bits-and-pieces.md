@@ -19,3 +19,13 @@ do
     echo $item
 done
 ```
+
+## Assign multi line text to a variable
+
+```bash
+DESCRIPTION=$(cat << EOM
+Please share the following KMS keystores secrets with application account xyz:
+Admins group is the owner of these secrets.
+EOM
+)
+```
