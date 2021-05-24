@@ -1,5 +1,32 @@
 # docker compose
 
+## Run one-off command and exist
+
+```yaml
+mssqlserver-setup:
+    image: mcr.microsoft.com/mssql/server:2019-latest
+    container_name: mssqlserver-setup
+    restart: "no"
+    depends_on:
+      - "${MSSQL_CONTAINER_NAME}"
+    entrypoint:
+      - /bin/bash
+      - -c
+      - |
+        echo "$$(date) Creating MS SQL Server DB in 10s ..."
+        sleep 10
+        cat /etc/db-migrate/create-database.sql | /opt/mssql-tools/bin/sqlcmd -S ${MSSQL_CONTAINER_NAME} -U SA -P "${MSSQL_DB_PASSWORD}"
+        echo "$$(date) Creared MS SQL Server DB successfully"
+    volumes:
+      - ./db/:/etc/db-migrate/
+      - ./db/create-database.sql:/etc/db-migrate/create-database.sql
+```
+
+Note worthy extras: 
+- `restart: "no"` make sure that container ends once command is completed
+- Variables like `${MSSQL_CONTAINER_NAME}` are loaded from `.env` file which sits next to the docker compose file 
+- `$` can be escaped by `$$` like `$$(date)`
+
 ## MinIO
 
 ```yaml
