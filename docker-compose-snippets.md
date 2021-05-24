@@ -18,7 +18,6 @@ mssqlserver-setup:
         cat /etc/db-migrate/create-database.sql | /opt/mssql-tools/bin/sqlcmd -S ${MSSQL_CONTAINER_NAME} -U SA -P "${MSSQL_DB_PASSWORD}"
         echo "$$(date) Creared MS SQL Server DB successfully"
     volumes:
-      - ./db/:/etc/db-migrate/
       - ./db/create-database.sql:/etc/db-migrate/create-database.sql
 ```
 
