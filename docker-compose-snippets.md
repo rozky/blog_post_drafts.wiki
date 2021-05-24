@@ -1,5 +1,8 @@
 # docker compose
 
+- [Run one-off command and exist](#run-one-off-command-and-exist)
+- [MinIO](#minio)
+
 ## Run one-off command and exist
 
 ```yaml
