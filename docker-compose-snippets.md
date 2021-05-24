@@ -28,6 +28,7 @@ Note worthy extras:
 - `restart: "no"` make sure that container ends once command is completed
 - Variables like `${MSSQL_CONTAINER_NAME}` are loaded from `.env` file which sits next to the docker compose file 
 - `$` can be escaped by `$$` like `$$(date)`
+- also shows how to create a database on MS SQL Server
 
 ## MinIO
 
