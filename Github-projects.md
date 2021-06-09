@@ -1,3 +1,10 @@
+## Programming cheatsheet
+
+- https://github.com/gto76/python-cheatsheet
+
+## Learning
+
+- https://github.com/labuladong/fucking-algorithm
 
 ## HTTP Tools
 
@@ -10,3 +17,7 @@
 ## Prompt
 
 - https://github.com/terkelg/prompts
+
+## Video processing, streaming
+
+- https://github.com/streamlink/streamlink
