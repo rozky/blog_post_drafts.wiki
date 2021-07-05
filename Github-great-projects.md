@@ -1,3 +1,7 @@
+## Public APIs
+
+- https://github.com/public-apis/public-apis
+
 ## Programming cheatsheet
 
 - https://github.com/gto76/python-cheatsheet
