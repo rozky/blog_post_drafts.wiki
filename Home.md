@@ -1,6 +1,7 @@
-## Java8
+## Java
 
 * [Tips for working with Java8 Date & DateTime](https://github.com/rozky/blog_post_drafts/wiki/Tips-for-working-with-Java8-Date-&-DateTime)
+* [Working with files](https://www.happycoders.eu/java/how-to-write-files-quickly-and-easily/#Writing_a_String_to_a_text_file)
 
 ## Docker
 
