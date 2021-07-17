@@ -1,3 +1,8 @@
+## Scalability
+
+* [awesome-scalability](https://github.com/binhnguyennus/awesome-scalability)
+
+
 ## Java
 
 * [Tips for working with Java8 Date & DateTime](https://github.com/rozky/blog_post_drafts/wiki/Tips-for-working-with-Java8-Date-&-DateTime)
@@ -6,6 +11,10 @@
 ## Python
 
 * [Comprehensive Python Cheatsheet](https://github.com/gto76/python-cheatsheet)
+
+## React
+
+* [Chakra UI](https://chakra-ui.com/
 
 ## Docker
 
