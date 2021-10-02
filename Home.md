@@ -4,13 +4,18 @@
 
 ## Design
 
-### Icons
+#### Icons
 
+* https://fonts.google.com/icons
 * https://github.com/atisawd/boxicons
 
-### Images
+#### Images
 
 * https://undraw.co/
+* https://www.humaaans.com/
+* https://unsplash.com/
+* https://www.freeimages.com/
+* https://pixabay.com/photos/eye-horse-pony-horse-eye-brown-6315225/
 
 ## Java
 
