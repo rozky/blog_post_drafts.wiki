@@ -2,6 +2,15 @@
 
 * [awesome-scalability](https://github.com/binhnguyennus/awesome-scalability)
 
+## Design
+
+### Icons
+
+* https://github.com/atisawd/boxicons
+
+### Images
+
+* https://undraw.co/
 
 ## Java
 
